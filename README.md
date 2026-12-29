@@ -95,3 +95,10 @@ Si encuentras un error, [**abre una incidencia**](https://github.com/AndyCG03/la
 ## Licencia
 
 © 2026 AndyCG03. **Todos los derechos reservados.** Puedes descargar el juego y jugarlo de forma gratuita para uso personal. No está permitido redistribuirlo, modificarlo ni reutilizar sus recursos sin permiso. Consulta [LICENSE](LICENSE).
+
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
